@@ -1,0 +1,8 @@
+{
+  "name": "Digitalización de Inspecciones",
+  "description": "Interfaz 3D interactiva para carga, extracción y vinculación de documentos PDF y paquetes ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
